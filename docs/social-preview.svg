@@ -1,0 +1,44 @@
+<!-- Social preview artwork (1280x640). Export to PNG and upload via Settings > Social preview. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Smart Device Communication Gateway">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#0b2a4a"/><stop offset="1" stop-color="#07332e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <style>
+      .k{font:700 18px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#67e8f9;letter-spacing:5px}
+      .title{font:800 72px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#f8fafc}
+      .sub{font:400 26px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#b9d2ea}
+      .pill{fill:#ffffff;fill-opacity:.08;stroke:#38bdf8;stroke-opacity:.55}
+      .pt{font:700 19px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#e0f2fe;text-anchor:middle}
+      .chip{font:700 19px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#052e2b;text-anchor:middle}
+      .foot{font:400 20px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#8fb3d9}
+    </style>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="10" fill="url(#accent)"/>
+  <circle cx="1140" cy="90" r="220" fill="#22d3ee" opacity=".10"/>
+  <circle cx="1200" cy="560" r="180" fill="#34d399" opacity=".10"/>
+  <g stroke="#38bdf8" stroke-opacity=".35" stroke-width="2" fill="none">
+    <path d="M1010 180 L1090 250 L1010 330 L920 260 Z"/>
+    <path d="M1090 250 L1180 190 M1090 250 L1180 320 M1010 330 L1010 430"/>
+  </g>
+  <g fill="#67e8f9"><circle cx="1010" cy="180" r="10"/><circle cx="1090" cy="250" r="13"/><circle cx="1010" cy="330" r="10"/><circle cx="920" cy="260" r="9"/><circle cx="1180" cy="190" r="9"/><circle cx="1180" cy="320" r="9"/><circle cx="1010" cy="430" r="9"/></g>
+  <text x="80" y="140" class="k">EMBEDDED · FREERTOS · C/C++</text>
+  <text x="80" y="228" class="title">Smart Device</text>
+  <text x="80" y="308" class="title">Communication Gateway</text>
+  <text x="80" y="368" class="sub">Packet processing, buffering, and data exchange</text>
+  <text x="80" y="406" class="sub">across five field interfaces.</text>
+  <g>
+    <rect x="80" y="452" width="92" height="44" rx="22" class="pill"/><text x="126" y="481" class="pt">SPI</text>
+    <rect x="188" y="452" width="92" height="44" rx="22" class="pill"/><text x="234" y="481" class="pt">I2C</text>
+    <rect x="296" y="452" width="104" height="44" rx="22" class="pill"/><text x="348" y="481" class="pt">UART</text>
+    <rect x="416" y="452" width="138" height="44" rx="22" class="pill"/><text x="485" y="481" class="pt">Ethernet</text>
+    <rect x="570" y="452" width="126" height="44" rx="22" class="pill"/><text x="633" y="481" class="pt">Modbus</text>
+  </g>
+  <rect x="80" y="524" width="300" height="48" rx="24" fill="url(#accent)"/>
+  <text x="230" y="555" class="chip">20–25% lower peak latency</text>
+  <text x="80" y="612" class="foot">github.com/abhishek-gorrepati/smart-device-communication-gateway</text>
+</svg>
